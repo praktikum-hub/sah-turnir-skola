@@ -1,10 +1,10 @@
 {
     "Marko Alač": {
-        "rejting": 1214.5,
-        "odigrano": 5,
+        "rejting": 1202.8,
+        "odigrano": 6,
         "pobjede": 3,
         "remiji": 0,
-        "porazi": 2
+        "porazi": 3
     },
     "Christian Lipovac": {
         "rejting": 1288.1,
@@ -91,9 +91,9 @@
         "porazi": 3
     },
     "Paolo Smirčić": {
-        "rejting": 1311.2,
-        "odigrano": 15,
-        "pobjede": 12,
+        "rejting": 1322.9,
+        "odigrano": 16,
+        "pobjede": 13,
         "remiji": 0,
         "porazi": 3
     },
